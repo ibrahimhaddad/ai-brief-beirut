@@ -1,9 +1,4 @@
 # Open opportunities. Deadlines are quoted strings (YYYY-MM-DD); past deadlines drop off the home page automatically at the next build.
-- name: "Global Sustainability Challenge (Stanford Doerr School of Sustainability and partners)"
-  deadline: "2026-11-22"
-  who: "Bachelor, master and PhD students, including in the Middle East."
-  audiences: [students]
-  source_url: "https://globalsustainabilitychallenge.org"
 - name: "Fulbright Visiting Scholar Program 2027 to 2028 (US Embassy Beirut)"
   deadline: "2026-12-01"
   who: "PhD holders teaching at an accredited Lebanese institution, with a Lebanese passport or Palestinian refugee document."

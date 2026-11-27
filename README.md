@@ -126,4 +126,4 @@ Brand files live in `assets/brand/`, all with text converted to outlines so they
 - `…-the-ai-brief-favicon.svg`, `-favicon-32.png`, `-favicon-16.svg/.png`: browser icons, with geometry tuned for small sizes.
 - `…-the-ai-brief-apple-touch-icon-180.png` and `-app-icon-512.png`: phone home screen and social avatar, on white.
 
-The header draws the mark inline; the edition line under the name comes from `edition` in `_config.yml`. Figures carry the mark at 20 px to the left of "The AI Brief - LB Edition" in the bottom right corner.
+The header draws the mark inline; the edition line under the name comes from `edition` in `_config.yml`. Figures carry the mark, about 32 px tall, to the left of "The AI Brief - LB Edition" in the bottom right corner.
