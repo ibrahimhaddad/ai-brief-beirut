@@ -1,9 +1,9 @@
 # Open opportunities. Deadlines are quoted strings (YYYY-MM-DD); past deadlines drop off the home page automatically at the next build.
-- name: "Fulbright Visiting Scholar Program 2027 to 2028 (US Embassy Beirut)"
-  deadline: "2026-12-01"
-  who: "PhD holders teaching at an accredited Lebanese institution, with a Lebanese passport or Palestinian refugee document."
-  audiences: [faculty]
-  source_url: "https://lb.usembassy.gov/the-fulbright-visiting-scholar-program-2027-2028/"
+- name: "Research to Business, cohort 2 (Union for the Mediterranean and AECID, led by Berytech)"
+  deadline: "2026-12-15"
+  who: "Applied research teams past proof of concept, with at least one core founder from Lebanon or another eligible Mediterranean country."
+  audiences: [faculty, entrepreneurs]
+  source_url: "https://berytech.org/programs/ufm-research-to-business/"
 - name: "MBZUAI master's and PhD admissions"
   deadline: "2026-12-15"
   who: "STEM graduates of any nationality who meet the grade and English rules; funded places pay a monthly stipend."
@@ -14,6 +14,11 @@
   who: "PhD defended Dec 2021 to Dec 2026, any nationality except French, living outside France; climate and energy themes."
   audiences: [faculty]
   source_url: "https://www.campusfrance.org/fr/mopga-2027"
+- name: "Open Agentic Web Challenge (Cognizant AI Lab, with MIT Media Lab, Mozilla, AWS and others)"
+  deadline: "2027-01-11"
+  who: "Developers, researchers, startups, businesses and students worldwide; a $13,000 prize fund."
+  audiences: [students, entrepreneurs]
+  source_url: "https://www.cognizant.com/us/en/ai-lab/blog/open-agentic-web-challenge"
 - name: "World Economic Forum Technology Pioneers 2027"
   deadline: "2027-01-31"
   who: "Series A frontier-tech companies under 10 years old, from any region."
