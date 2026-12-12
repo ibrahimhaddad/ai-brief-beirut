@@ -1,26 +1,36 @@
 # Open opportunities. Deadlines are quoted strings (YYYY-MM-DD); past deadlines drop off the home page automatically at the next build.
-- name: "Research to Business, cohort 2 (Union for the Mediterranean and AECID, led by Berytech)"
-  deadline: "2026-12-15"
-  who: "Applied research teams past proof of concept, with at least one core founder from Lebanon or another eligible Mediterranean country."
+- name: "Mozilla Fellowship 2027 to 2028 (letters of intent)"
+  deadline: "2026-12-17"
+  who: "Individuals; 10 fellowships of $100,000 or $125,000 for 12 months; country rules are in the call's RFP."
   audiences: [faculty, entrepreneurs]
-  source_url: "https://berytech.org/programs/ufm-research-to-business/"
-- name: "MBZUAI master's and PhD admissions"
-  deadline: "2026-12-15"
-  who: "STEM graduates of any nationality who meet the grade and English rules; funded places pay a monthly stipend."
+  source_url: "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+- name: "KAUST graduate admissions for fall 2027, round 2"
+  deadline: "2027-01-03"
+  who: "MS, MS/PhD and PhD applicants; admitted students get the KAUST Fellowship (tuition, housing, insurance and a stipend)."
   audiences: [students]
-  source_url: "https://mbzuai.ac.ae/study/admission-process"
-- name: "MOPGA 2027 postdoctoral grant (Campus France)"
-  deadline: "2026-12-15"
-  who: "PhD defended Dec 2021 to Dec 2026, any nationality except French, living outside France; climate and energy themes."
-  audiences: [faculty]
-  source_url: "https://www.campusfrance.org/fr/mopga-2027"
+  source_url: "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+- name: "Changemakers for Responsible Tech and AI 2027, MENA and SWANA cohort"
+  deadline: "2027-01-06"
+  who: "Ages 18 to 35, Lebanon eligible; a €1,200 stipend and a regional summit."
+  audiences: [students, entrepreneurs]
+  source_url: "https://changemakerxchange.org/ai/"
 - name: "Open Agentic Web Challenge (Cognizant AI Lab, with MIT Media Lab, Mozilla, AWS and others)"
   deadline: "2027-01-11"
   who: "Developers, researchers, startups, businesses and students worldwide; a $13,000 prize fund."
   audiences: [students, entrepreneurs]
   source_url: "https://www.cognizant.com/us/en/ai-lab/blog/open-agentic-web-challenge"
+- name: "Book chapters on AI in education (AUF and the World Digital Education Alliance)"
+  deadline: "2027-01-17"
+  who: "Researchers, teachers and education professionals worldwide; chapters in English for a Springer volume."
+  audiences: [faculty]
+  source_url: "https://appels-propositions.auf.org/en/transformation-pedagogique-axee-sur-les-scenarios-meilleures-pratiques-en-matiere-d-intelligence-artificielle-dans-l-education"
 - name: "World Economic Forum Technology Pioneers 2027"
   deadline: "2027-01-31"
   who: "Series A frontier-tech companies under 10 years old, from any region."
   audiences: [entrepreneurs, enterprises]
   source_url: "https://initiatives.weforum.org/technology-pioneers/criteria"
+- name: "Microsoft Imagine Cup 2027"
+  deadline: "2027-02-28"
+  who: "Startups registered on or after Nov 2, 2024, not past Series C; founders 18 or over; students not required."
+  audiences: [students, entrepreneurs]
+  source_url: "https://imaginecup.microsoft.com/"
