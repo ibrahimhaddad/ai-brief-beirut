@@ -5,7 +5,7 @@ permalink: /about/
 description: "What The AI Brief - LB Edition is, who it is for, and how each issue is made."
 ---
 
-The AI Brief - LB Edition is a weekly newsletter by [Ibrahim Haddad]({{ '/author/' | relative_url }}). LB is the country code for Lebanon.
+The AI Brief - LB Edition is a weekly newsletter by [Dr. Ibrahim F. Haddad]({{ '/author/' | relative_url }}). LB is the country code for Lebanon.
 
 ## What it is for
 
@@ -58,7 +58,7 @@ The AI Brief - LB Edition: a weekly briefing on what AI news means for Lebanon a
 
 **Longer description** (for a resources page or newsletter):
 
-The AI Brief - LB Edition is a free weekly briefing by Ibrahim Haddad. Each Friday it explains what the week's AI developments mean for university staff, faculty and students, founders and businesses in Lebanon and the region, with a full issue and a two-minute page for each audience.
+The AI Brief - LB Edition is a free weekly briefing by Dr. Ibrahim F. Haddad. Each Friday it explains what the week's AI developments mean for university staff, faculty and students, founders and businesses in Lebanon and the region, with a full issue and a two-minute page for each audience.
 
 ### Logos
 
