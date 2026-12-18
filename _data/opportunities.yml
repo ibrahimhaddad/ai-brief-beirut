@@ -1,9 +1,9 @@
 # Open opportunities. Deadlines are quoted strings (YYYY-MM-DD); past deadlines drop off the home page automatically at the next build.
-- name: "Mozilla Fellowship 2027 to 2028 (letters of intent)"
-  deadline: "2026-12-17"
-  who: "Individuals; 10 fellowships of $100,000 or $125,000 for 12 months; country rules are in the call's RFP."
-  audiences: [faculty, entrepreneurs]
-  source_url: "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+- name: "Diwan Lab, Lebanon's public-sector innovation lab (Siren Analytics, with the Ministry of State for Technology and AI)"
+  deadline: "2026-12-31"
+  who: "Anyone ready to build solutions for public challenges, including fresh graduates, entrepreneurs, technology experts and public-sector specialists; an eight-week hybrid programme, no prize named."
+  audiences: [students, entrepreneurs]
+  source_url: "https://diwanlab.com/"
 - name: "KAUST graduate admissions for fall 2027, round 2"
   deadline: "2027-01-03"
   who: "MS, MS/PhD and PhD applicants; admitted students get the KAUST Fellowship (tuition, housing, insurance and a stipend)."
