@@ -1,0 +1,1919 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="486pt" viewBox="0 0 864 486" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-26T20:55:28.214405</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 486 
+L 864 486 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 571.0707 448.9632 
+L 585.3555 448.9632 
+L 590.4243 454.032 
+L 590.4243 468.3168 
+L 571.0707 468.3168 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #00664f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 585.3555 448.9632 
+L 585.3555 454.032 
+L 590.4243 454.032 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #7fb2a7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 51.84 392.4 
+L 264.96 392.4 
+Q 273.6 392.4 273.6 383.76 
+L 273.6 163.44 
+Q 273.6 154.8 264.96 154.8 
+L 51.84 154.8 
+Q 43.2 154.8 43.2 163.44 
+L 43.2 383.76 
+Q 43.2 392.4 51.84 392.4 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #ffffff; stroke: #e6e8ea; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 325.44 392.4 
+L 538.56 392.4 
+Q 547.2 392.4 547.2 383.76 
+L 547.2 163.44 
+Q 547.2 154.8 538.56 154.8 
+L 325.44 154.8 
+Q 316.8 154.8 316.8 163.44 
+L 316.8 383.76 
+Q 316.8 392.4 325.44 392.4 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #ffffff; stroke: #e6e8ea; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 599.04 392.4 
+L 812.16 392.4 
+Q 820.8 392.4 820.8 383.76 
+L 820.8 163.44 
+Q 820.8 154.8 812.16 154.8 
+L 599.04 154.8 
+Q 590.4 154.8 590.4 163.44 
+L 590.4 383.76 
+Q 590.4 392.4 599.04 392.4 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #ffffff; stroke: #e6e8ea; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 141.12 275.76 
+Q 159.12 275.76 174.660325 275.76 
+" clip-path="url(#p569c2c1cbd)" style="fill: none; stroke: #6e767c; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 165.860325 271.36 
+L 174.660325 275.76 
+L 165.860325 280.16 
+z
+" clip-path="url(#p569c2c1cbd)" style="fill: #6e767c; stroke: #6e767c; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- Alfa's targets for its AI network centre -->
+    <g style="fill: #333f48" transform="translate(43.2 63.6192) scale(0.3168 -0.3168)">
+     <defs>
+      <path id="RalewayLF-Bold-1" d="M 1709 4544 
+L 2605 4544 
+L 4275 0 
+L 3366 0 
+L 2944 1133 
+L 1357 1133 
+L 941 0 
+L 32 0 
+L 1709 4544 
+z
+M 2784 1754 
+L 2157 3629 
+L 1504 1754 
+L 2784 1754 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-149" d="M 384 4672 
+L 1242 4672 
+L 1242 1075 
+Q 1242 845 1318 765 
+Q 1395 685 1530 685 
+Q 1632 685 1741 710 
+Q 1850 736 1933 774 
+L 2048 122 
+Q 1875 38 1644 -6 
+Q 1414 -51 1229 -51 
+Q 826 -51 605 163 
+Q 384 378 384 774 
+L 384 4672 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-126" d="M 595 0 
+L 595 2522 
+L 154 2522 
+L 154 3174 
+L 595 3174 
+L 595 3379 
+Q 595 3795 732 4099 
+Q 870 4403 1123 4569 
+Q 1376 4736 1715 4736 
+Q 1920 4736 2128 4685 
+Q 2336 4634 2541 4538 
+L 2368 3891 
+Q 2272 3942 2144 3977 
+Q 2016 4013 1901 4013 
+Q 1683 4013 1568 3859 
+Q 1453 3706 1453 3411 
+L 1453 3174 
+L 2272 3174 
+L 2272 2522 
+L 1453 2522 
+L 1453 0 
+L 595 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-e5" d="M 160 992 
+Q 160 1318 342 1564 
+Q 525 1811 851 1945 
+Q 1178 2080 1600 2080 
+Q 1811 2080 2028 2048 
+Q 2246 2016 2406 1946 
+L 2406 2125 
+Q 2406 2445 2217 2617 
+Q 2029 2790 1658 2790 
+Q 1382 2790 1132 2694 
+Q 883 2598 608 2413 
+L 333 2976 
+Q 666 3194 1014 3302 
+Q 1363 3411 1747 3411 
+Q 2464 3411 2864 3052 
+Q 3264 2694 3264 2029 
+L 3264 960 
+Q 3264 826 3312 768 
+Q 3360 710 3469 698 
+L 3469 0 
+Q 3354 -19 3261 -32 
+Q 3168 -45 3104 -45 
+Q 2848 -45 2717 70 
+Q 2586 186 2554 352 
+L 2534 525 
+Q 2317 243 1990 89 
+Q 1664 -64 1325 -64 
+Q 992 -64 726 73 
+Q 461 211 310 451 
+Q 160 691 160 992 
+z
+M 2246 819 
+Q 2317 896 2361 973 
+Q 2406 1050 2406 1114 
+L 2406 1453 
+Q 2253 1517 2073 1552 
+Q 1894 1587 1734 1587 
+Q 1402 1587 1187 1443 
+Q 973 1299 973 1062 
+Q 973 934 1043 819 
+Q 1114 704 1248 633 
+Q 1382 563 1568 563 
+Q 1760 563 1945 636 
+Q 2131 710 2246 819 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-364" d="M 390 3194 
+L 390 4627 
+L 1120 4627 
+L 1120 3194 
+L 390 3194 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-18a" d="M 1626 -64 
+Q 1197 -64 806 77 
+Q 416 218 134 493 
+L 442 1050 
+Q 742 806 1033 691 
+Q 1325 576 1594 576 
+Q 1843 576 1993 665 
+Q 2144 755 2144 934 
+Q 2144 1056 2061 1123 
+Q 1978 1190 1821 1241 
+Q 1664 1293 1440 1357 
+Q 1069 1478 819 1593 
+Q 570 1709 445 1885 
+Q 320 2061 320 2336 
+Q 320 2669 489 2909 
+Q 659 3149 963 3283 
+Q 1267 3418 1677 3418 
+Q 2035 3418 2355 3306 
+Q 2675 3194 2938 2944 
+L 2592 2400 
+Q 2336 2598 2105 2691 
+Q 1875 2784 1638 2784 
+Q 1504 2784 1385 2752 
+Q 1267 2720 1193 2646 
+Q 1120 2573 1120 2438 
+Q 1120 2317 1187 2249 
+Q 1254 2182 1392 2131 
+Q 1530 2080 1728 2016 
+Q 2131 1901 2409 1779 
+Q 2688 1658 2829 1482 
+Q 2970 1306 2970 998 
+Q 2970 499 2605 217 
+Q 2240 -64 1626 -64 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-385" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-196" d="M 2400 173 
+Q 2291 128 2137 70 
+Q 1984 13 1808 -22 
+Q 1632 -58 1453 -58 
+Q 1216 -58 1017 25 
+Q 819 109 700 291 
+Q 582 474 582 768 
+L 582 2694 
+L 141 2694 
+L 141 3354 
+L 582 3354 
+L 582 4442 
+L 1440 4442 
+L 1440 3354 
+L 2144 3354 
+L 2144 2694 
+L 1440 2694 
+L 1440 1056 
+Q 1446 883 1536 806 
+Q 1626 730 1760 730 
+Q 1894 730 2022 774 
+Q 2150 819 2227 851 
+L 2400 173 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-182" d="M 2387 2611 
+Q 1997 2611 1689 2460 
+Q 1382 2310 1248 2029 
+L 1248 0 
+L 390 0 
+L 390 3354 
+L 1178 3354 
+L 1178 2637 
+Q 1357 2982 1632 3180 
+Q 1907 3379 2214 3398 
+Q 2285 3398 2323 3398 
+Q 2362 3398 2387 3392 
+L 2387 2611 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-127" d="M 1702 -19 
+Q 1370 -19 1091 112 
+Q 813 243 611 480 
+Q 410 717 301 1024 
+Q 192 1331 192 1677 
+Q 192 2042 307 2355 
+Q 422 2669 630 2909 
+Q 838 3149 1123 3280 
+Q 1408 3411 1754 3411 
+Q 2144 3411 2438 3235 
+Q 2733 3059 2925 2765 
+L 2925 3354 
+L 3674 3354 
+L 3674 160 
+Q 3674 -339 3434 -694 
+Q 3194 -1050 2771 -1238 
+Q 2349 -1427 1811 -1427 
+Q 1267 -1427 889 -1244 
+Q 512 -1062 243 -730 
+L 710 -275 
+Q 902 -512 1193 -646 
+Q 1485 -781 1811 -781 
+Q 2086 -781 2313 -681 
+Q 2541 -582 2678 -374 
+Q 2816 -166 2816 160 
+L 2816 582 
+Q 2650 294 2346 137 
+Q 2042 -19 1702 -19 
+z
+M 1990 666 
+Q 2131 666 2259 710 
+Q 2387 755 2496 832 
+Q 2605 909 2688 1014 
+Q 2771 1120 2816 1229 
+L 2816 2029 
+Q 2739 2227 2601 2374 
+Q 2464 2522 2294 2602 
+Q 2125 2682 1939 2682 
+Q 1741 2682 1581 2598 
+Q 1421 2515 1305 2364 
+Q 1190 2214 1129 2032 
+Q 1069 1850 1069 1651 
+Q 1069 1446 1139 1267 
+Q 1210 1088 1334 953 
+Q 1459 819 1628 742 
+Q 1798 666 1990 666 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-10e" d="M 1946 -64 
+Q 1542 -64 1216 73 
+Q 890 211 659 451 
+Q 429 691 304 1001 
+Q 179 1312 179 1658 
+Q 179 2138 393 2534 
+Q 608 2931 1008 3171 
+Q 1408 3411 1952 3411 
+Q 2502 3411 2892 3171 
+Q 3283 2931 3491 2537 
+Q 3699 2144 3699 1690 
+Q 3699 1613 3692 1533 
+Q 3686 1453 3680 1402 
+L 1088 1402 
+Q 1114 1146 1238 954 
+Q 1363 762 1558 662 
+Q 1754 563 1978 563 
+Q 2234 563 2461 688 
+Q 2688 813 2771 1018 
+L 3507 813 
+Q 3386 557 3158 358 
+Q 2931 160 2624 48 
+Q 2317 -64 1946 -64 
+z
+M 1069 1946 
+L 2822 1946 
+Q 2797 2202 2678 2390 
+Q 2560 2579 2368 2684 
+Q 2176 2790 1939 2790 
+Q 1709 2790 1520 2684 
+Q 1331 2579 1212 2390 
+Q 1094 2202 1069 1946 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-15c" d="M 1939 -64 
+Q 1530 -64 1203 73 
+Q 877 211 649 454 
+Q 422 698 300 1011 
+Q 179 1325 179 1670 
+Q 179 2022 300 2336 
+Q 422 2650 649 2893 
+Q 877 3136 1203 3273 
+Q 1530 3411 1939 3411 
+Q 2349 3411 2672 3273 
+Q 2995 3136 3225 2893 
+Q 3456 2650 3574 2336 
+Q 3693 2022 3693 1670 
+Q 3693 1325 3574 1011 
+Q 3456 698 3229 454 
+Q 3002 211 2675 73 
+Q 2349 -64 1939 -64 
+z
+M 1062 1670 
+Q 1062 1376 1177 1149 
+Q 1293 922 1491 794 
+Q 1690 666 1939 666 
+Q 2182 666 2380 797 
+Q 2579 928 2697 1155 
+Q 2816 1382 2816 1677 
+Q 2816 1965 2697 2195 
+Q 2579 2426 2380 2554 
+Q 2182 2682 1939 2682 
+Q 1690 2682 1491 2550 
+Q 1293 2419 1177 2192 
+Q 1062 1965 1062 1670 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-133" d="M 390 0 
+L 390 3354 
+L 1248 3354 
+L 1248 0 
+L 390 0 
+z
+M 390 3821 
+L 390 4672 
+L 1248 4672 
+L 1248 3821 
+L 390 3821 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-4e" d="M 474 0 
+L 474 4544 
+L 1357 4544 
+L 1357 0 
+L 474 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-153" d="M 3507 0 
+L 2650 0 
+L 2650 1882 
+Q 2650 2285 2509 2470 
+Q 2368 2656 2118 2656 
+Q 1946 2656 1770 2566 
+Q 1594 2477 1453 2320 
+Q 1312 2163 1248 1958 
+L 1248 0 
+L 390 0 
+L 390 3354 
+L 1165 3354 
+L 1165 2733 
+Q 1293 2950 1491 3100 
+Q 1690 3251 1949 3331 
+Q 2208 3411 2496 3411 
+Q 2810 3411 3011 3299 
+Q 3213 3187 3318 2998 
+Q 3424 2810 3465 2573 
+Q 3507 2336 3507 2093 
+L 3507 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-1b6" d="M 4550 3354 
+L 5363 3354 
+L 3962 0 
+L 3245 0 
+L 2682 1440 
+L 2131 0 
+L 1408 0 
+L 13 3354 
+L 819 3354 
+L 1818 819 
+L 2208 1914 
+L 1626 3347 
+L 2336 3347 
+L 2682 2323 
+L 3034 3347 
+L 3744 3347 
+L 3162 1914 
+L 3558 819 
+L 4550 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-146" d="M 2682 0 
+L 1702 1446 
+L 1248 998 
+L 1248 0 
+L 390 0 
+L 390 4672 
+L 1248 4672 
+L 1248 1843 
+L 2598 3347 
+L 3507 3347 
+L 2259 1926 
+L 3597 0 
+L 2682 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-101" d="M 1952 -64 
+Q 1542 -64 1216 73 
+Q 890 211 659 457 
+Q 429 704 304 1017 
+Q 179 1331 179 1677 
+Q 179 2150 393 2544 
+Q 608 2938 1005 3174 
+Q 1402 3411 1946 3411 
+Q 2490 3411 2880 3174 
+Q 3270 2938 3462 2554 
+L 2624 2298 
+Q 2515 2483 2336 2582 
+Q 2157 2682 1939 2682 
+Q 1696 2682 1494 2557 
+Q 1293 2432 1177 2205 
+Q 1062 1978 1062 1677 
+Q 1062 1382 1180 1155 
+Q 1299 928 1497 797 
+Q 1696 666 1939 666 
+Q 2093 666 2230 717 
+Q 2368 768 2477 857 
+Q 2586 947 2637 1062 
+L 3475 806 
+Q 3360 557 3139 358 
+Q 2918 160 2620 48 
+Q 2323 -64 1952 -64 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Bold-1"/>
+     <use xlink:href="#RalewayLF-Bold-149" transform="translate(66.90625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-126" transform="translate(98.203125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-e5" transform="translate(134.90625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-364" transform="translate(190.21875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-18a" transform="translate(212.71875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(262.125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-196" transform="translate(286.125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-e5" transform="translate(324.53125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-182" transform="translate(381.9375 0)"/>
+     <use xlink:href="#RalewayLF-Bold-127" transform="translate(420.140625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-10e" transform="translate(483.546875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-196" transform="translate(542.953125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-18a" transform="translate(581.359375 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(630.765625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-126" transform="translate(654.765625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-15c" transform="translate(691.0625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-182" transform="translate(751.65625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(788.15625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-133" transform="translate(812.15625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-196" transform="translate(837.65625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-18a" transform="translate(876.0625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(925.46875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-1" transform="translate(946.375 0)"/>
+     <use xlink:href="#RalewayLF-Bold-4e" transform="translate(1013.578125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(1042.171875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-153" transform="translate(1066.171875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-10e" transform="translate(1126.578125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-196" transform="translate(1185.984375 0)"/>
+     <use xlink:href="#RalewayLF-Bold-1b6" transform="translate(1224.1875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-15c" transform="translate(1306.296875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-182" transform="translate(1366.890625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-146" transform="translate(1405.59375 0)"/>
+     <use xlink:href="#RalewayLF-Bold-385" transform="translate(1461.390625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-101" transform="translate(1485.390625 0)"/>
+     <use xlink:href="#RalewayLF-Bold-10e" transform="translate(1541.296875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-153" transform="translate(1601.203125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-196" transform="translate(1661.3125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-182" transform="translate(1699.71875 0)"/>
+     <use xlink:href="#RalewayLF-Bold-10e" transform="translate(1737.71875 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- Goals set at launch for 2027, not results -->
+    <g style="fill: #6e767c" transform="translate(43.2 98.784) scale(0.216 -0.216)">
+     <defs>
+      <path id="RalewayLF-Regular-42" d="M 2394 -32 
+Q 1939 -32 1548 163 
+Q 1158 358 870 691 
+Q 582 1024 425 1433 
+Q 269 1843 269 2278 
+Q 269 2739 425 3152 
+Q 582 3565 864 3885 
+Q 1146 4205 1530 4390 
+Q 1914 4576 2368 4576 
+Q 3040 4576 3462 4301 
+Q 3885 4026 4102 3584 
+L 3757 3354 
+Q 3539 3776 3174 3974 
+Q 2810 4173 2362 4173 
+Q 1984 4173 1680 4013 
+Q 1376 3853 1158 3584 
+Q 941 3315 829 2976 
+Q 717 2637 717 2272 
+Q 717 1888 845 1545 
+Q 973 1203 1209 937 
+Q 1446 672 1756 521 
+Q 2067 371 2426 371 
+Q 2842 371 3213 579 
+Q 3584 787 3923 1222 
+L 3923 749 
+Q 3277 -32 2394 -32 
+z
+M 3853 1888 
+L 2842 1888 
+L 2842 2234 
+L 4230 2234 
+L 4230 0 
+L 3853 0 
+L 3853 1888 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-15c" d="M 1901 -64 
+Q 1542 -64 1238 73 
+Q 934 211 713 451 
+Q 493 691 371 1001 
+Q 250 1312 250 1658 
+Q 250 2016 371 2326 
+Q 493 2637 717 2877 
+Q 941 3117 1245 3254 
+Q 1549 3392 1907 3392 
+Q 2266 3392 2566 3254 
+Q 2867 3117 3091 2877 
+Q 3315 2637 3436 2326 
+Q 3558 2016 3558 1658 
+Q 3558 1312 3436 1001 
+Q 3315 691 3094 451 
+Q 2874 211 2570 73 
+Q 2266 -64 1901 -64 
+z
+M 691 1651 
+Q 691 1280 854 976 
+Q 1018 672 1293 496 
+Q 1568 320 1901 320 
+Q 2234 320 2509 499 
+Q 2784 678 2950 988 
+Q 3117 1299 3117 1664 
+Q 3117 2035 2950 2342 
+Q 2784 2650 2509 2829 
+Q 2234 3008 1901 3008 
+Q 1568 3008 1296 2822 
+Q 1024 2637 857 2333 
+Q 691 2029 691 1651 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-e5" d="M 211 960 
+Q 211 1274 390 1501 
+Q 570 1728 886 1853 
+Q 1203 1978 1619 1978 
+Q 1862 1978 2124 1939 
+Q 2387 1901 2592 1824 
+L 2592 2106 
+Q 2592 2528 2342 2777 
+Q 2093 3027 1651 3027 
+Q 1382 3027 1123 2928 
+Q 864 2829 582 2637 
+L 416 2944 
+Q 742 3168 1056 3280 
+Q 1370 3392 1696 3392 
+Q 2310 3392 2668 3040 
+Q 3027 2688 3027 2067 
+L 3027 525 
+Q 3027 435 3065 393 
+Q 3104 352 3187 346 
+L 3187 0 
+Q 3117 -6 3065 -12 
+Q 3014 -19 2989 -13 
+Q 2829 -6 2745 90 
+Q 2662 186 2656 294 
+L 2650 538 
+Q 2426 250 2067 93 
+Q 1709 -64 1338 -64 
+Q 1018 -64 758 73 
+Q 499 211 355 444 
+Q 211 678 211 960 
+z
+M 2445 704 
+Q 2515 794 2553 877 
+Q 2592 960 2592 1024 
+L 2592 1510 
+Q 2374 1594 2140 1638 
+Q 1907 1683 1670 1683 
+Q 1203 1683 915 1497 
+Q 627 1312 627 992 
+Q 627 806 723 643 
+Q 819 480 1004 374 
+Q 1190 269 1440 269 
+Q 1754 269 2026 390 
+Q 2298 512 2445 704 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-149" d="M 499 4672 
+L 934 4672 
+L 934 755 
+Q 934 506 1024 429 
+Q 1114 352 1242 352 
+Q 1357 352 1472 377 
+Q 1587 403 1670 429 
+L 1747 77 
+Q 1626 26 1450 -6 
+Q 1274 -38 1146 -38 
+Q 851 -38 675 134 
+Q 499 307 499 608 
+L 499 4672 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-18a" d="M 1574 -64 
+Q 1165 -64 813 70 
+Q 461 205 205 480 
+L 384 787 
+Q 666 525 950 406 
+Q 1235 288 1555 288 
+Q 1946 288 2189 445 
+Q 2432 602 2432 896 
+Q 2432 1094 2313 1200 
+Q 2195 1306 1974 1373 
+Q 1754 1440 1446 1517 
+Q 1101 1613 867 1718 
+Q 634 1824 515 1987 
+Q 397 2150 397 2413 
+Q 397 2739 560 2953 
+Q 723 3168 1008 3280 
+Q 1293 3392 1645 3392 
+Q 2029 3392 2323 3270 
+Q 2618 3149 2803 2931 
+L 2592 2637 
+Q 2413 2842 2166 2941 
+Q 1920 3040 1619 3040 
+Q 1414 3040 1228 2985 
+Q 1043 2931 924 2806 
+Q 806 2682 806 2464 
+Q 806 2285 896 2185 
+Q 986 2086 1165 2019 
+Q 1344 1952 1606 1875 
+Q 1984 1773 2265 1667 
+Q 2547 1562 2700 1395 
+Q 2854 1229 2854 928 
+Q 2854 461 2502 198 
+Q 2150 -64 1574 -64 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-385" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-10e" d="M 1920 -64 
+Q 1562 -64 1254 73 
+Q 947 211 723 451 
+Q 499 691 374 1004 
+Q 250 1318 250 1677 
+Q 250 2144 464 2534 
+Q 678 2925 1056 3158 
+Q 1434 3392 1914 3392 
+Q 2406 3392 2774 3155 
+Q 3142 2918 3353 2531 
+Q 3565 2144 3565 1683 
+Q 3565 1632 3565 1584 
+Q 3565 1536 3558 1510 
+L 704 1510 
+Q 736 1152 905 873 
+Q 1075 595 1347 432 
+Q 1619 269 1939 269 
+Q 2266 269 2557 435 
+Q 2848 602 2963 870 
+L 3341 768 
+Q 3238 531 3027 339 
+Q 2816 147 2531 41 
+Q 2246 -64 1920 -64 
+z
+M 691 1824 
+L 3155 1824 
+Q 3130 2189 2960 2464 
+Q 2790 2739 2518 2896 
+Q 2246 3053 1920 3053 
+Q 1594 3053 1325 2896 
+Q 1056 2739 886 2460 
+Q 717 2182 691 1824 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-196" d="M 2080 160 
+Q 2029 141 1920 89 
+Q 1811 38 1657 0 
+Q 1504 -38 1325 -38 
+Q 1139 -38 976 32 
+Q 813 102 717 246 
+Q 621 390 621 602 
+L 621 2989 
+L 160 2989 
+L 160 3334 
+L 621 3334 
+L 621 4461 
+L 1056 4461 
+L 1056 3334 
+L 1824 3334 
+L 1824 2989 
+L 1056 2989 
+L 1056 723 
+Q 1069 544 1187 454 
+Q 1306 365 1459 365 
+Q 1638 365 1785 425 
+Q 1933 486 1965 512 
+L 2080 160 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-19e" d="M 448 1376 
+L 448 3334 
+L 883 3334 
+L 883 1453 
+Q 883 883 1078 601 
+Q 1274 320 1658 320 
+Q 1914 320 2154 432 
+Q 2394 544 2579 752 
+Q 2765 960 2861 1235 
+L 2861 3334 
+L 3296 3334 
+L 3296 525 
+Q 3296 435 3334 393 
+Q 3373 352 3450 346 
+L 3450 0 
+Q 3373 -6 3328 -9 
+Q 3283 -13 3245 -13 
+Q 3117 0 3024 89 
+Q 2931 179 2925 307 
+L 2912 755 
+Q 2694 371 2320 153 
+Q 1946 -64 1510 -64 
+Q 986 -64 717 301 
+Q 448 666 448 1376 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-153" d="M 3283 0 
+L 2848 0 
+L 2848 1862 
+Q 2848 2451 2675 2723 
+Q 2502 2995 2131 2995 
+Q 1875 2995 1625 2870 
+Q 1376 2746 1187 2531 
+Q 998 2317 915 2042 
+L 915 0 
+L 480 0 
+L 480 3334 
+L 877 3334 
+L 877 2579 
+Q 1011 2822 1228 3004 
+Q 1446 3187 1721 3289 
+Q 1997 3392 2291 3392 
+Q 2566 3392 2758 3289 
+Q 2950 3187 3065 2998 
+Q 3181 2810 3232 2544 
+Q 3283 2278 3283 1952 
+L 3283 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-101" d="M 1926 -64 
+Q 1562 -64 1258 73 
+Q 954 211 726 454 
+Q 499 698 374 1011 
+Q 250 1325 250 1677 
+Q 250 2150 461 2540 
+Q 672 2931 1049 3161 
+Q 1427 3392 1920 3392 
+Q 2387 3392 2745 3177 
+Q 3104 2963 3277 2598 
+L 2854 2464 
+Q 2714 2720 2461 2864 
+Q 2208 3008 1901 3008 
+Q 1568 3008 1293 2835 
+Q 1018 2662 854 2361 
+Q 691 2061 691 1677 
+Q 691 1299 857 992 
+Q 1024 685 1299 502 
+Q 1574 320 1907 320 
+Q 2125 320 2326 397 
+Q 2528 474 2678 605 
+Q 2829 736 2880 890 
+L 3309 762 
+Q 3219 525 3011 336 
+Q 2803 147 2524 41 
+Q 2246 -64 1926 -64 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-12e" d="M 3283 0 
+L 2848 0 
+L 2848 1862 
+Q 2848 2426 2649 2710 
+Q 2451 2995 2080 2995 
+Q 1837 2995 1597 2870 
+Q 1357 2746 1174 2531 
+Q 992 2317 915 2042 
+L 915 0 
+L 480 0 
+L 480 4672 
+L 915 4672 
+L 915 2579 
+Q 1114 2950 1469 3171 
+Q 1824 3392 2227 3392 
+Q 2515 3392 2716 3289 
+Q 2918 3187 3043 2992 
+Q 3168 2797 3225 2537 
+Q 3283 2278 3283 1952 
+L 3283 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-126" d="M 640 0 
+L 640 2989 
+L 179 2989 
+L 179 3334 
+L 640 3334 
+L 640 3424 
+Q 640 3834 758 4128 
+Q 877 4422 1097 4579 
+Q 1318 4736 1619 4736 
+Q 1818 4736 2003 4678 
+Q 2189 4621 2323 4525 
+L 2189 4211 
+Q 2106 4282 1971 4320 
+Q 1837 4358 1702 4358 
+Q 1402 4358 1238 4121 
+Q 1075 3885 1075 3437 
+L 1075 3334 
+L 1997 3334 
+L 1997 2989 
+L 1075 2989 
+L 1075 0 
+L 640 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-182" d="M 2144 2950 
+Q 1709 2938 1379 2707 
+Q 1050 2477 915 2074 
+L 915 0 
+L 480 0 
+L 480 3334 
+L 890 3334 
+L 890 2534 
+Q 1062 2886 1347 3104 
+Q 1632 3322 1952 3347 
+Q 2016 3354 2064 3354 
+Q 2112 3354 2144 3347 
+L 2144 2950 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-312" d="M 307 0 
+Q 301 403 371 710 
+Q 442 1018 586 1254 
+Q 730 1491 934 1667 
+Q 1139 1843 1395 1978 
+Q 1638 2112 1900 2224 
+Q 2163 2336 2387 2470 
+Q 2611 2605 2748 2800 
+Q 2886 2995 2886 3290 
+Q 2886 3533 2780 3737 
+Q 2675 3942 2457 4067 
+Q 2240 4192 1907 4192 
+Q 1581 4192 1328 4083 
+Q 1075 3974 905 3820 
+Q 736 3667 634 3539 
+L 346 3821 
+Q 384 3866 502 3994 
+Q 621 4122 822 4262 
+Q 1024 4403 1302 4502 
+Q 1581 4602 1952 4602 
+Q 2426 4602 2739 4419 
+Q 3053 4237 3209 3942 
+Q 3366 3648 3366 3296 
+Q 3366 2957 3235 2723 
+Q 3104 2490 2896 2333 
+Q 2688 2176 2448 2061 
+Q 2208 1946 1997 1843 
+Q 1587 1658 1344 1478 
+Q 1101 1299 982 1120 
+Q 864 941 825 761 
+Q 787 582 781 397 
+L 3373 397 
+L 3373 0 
+L 307 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-310" d="M 2189 -64 
+Q 1728 -51 1376 160 
+Q 1024 371 787 713 
+Q 550 1056 428 1456 
+Q 307 1856 307 2240 
+Q 307 2650 438 3059 
+Q 570 3469 816 3805 
+Q 1062 4141 1408 4342 
+Q 1754 4544 2189 4544 
+Q 2656 4544 3005 4326 
+Q 3354 4109 3590 3763 
+Q 3827 3418 3945 3014 
+Q 4064 2611 4064 2240 
+Q 4064 1824 3933 1417 
+Q 3802 1011 3558 678 
+Q 3315 346 2966 144 
+Q 2618 -58 2189 -64 
+z
+M 762 2240 
+Q 774 1907 867 1571 
+Q 960 1235 1139 956 
+Q 1318 678 1577 508 
+Q 1837 339 2189 339 
+Q 2547 339 2816 518 
+Q 3085 698 3261 989 
+Q 3437 1280 3526 1609 
+Q 3616 1939 3616 2240 
+Q 3616 2573 3520 2909 
+Q 3424 3245 3238 3523 
+Q 3053 3802 2790 3971 
+Q 2528 4141 2189 4141 
+Q 1824 4141 1555 3958 
+Q 1286 3776 1110 3488 
+Q 934 3200 848 2870 
+Q 762 2541 762 2240 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-317" d="M 2650 4141 
+L 198 4141 
+L 198 4544 
+L 3341 4544 
+L 1037 0 
+L 550 0 
+L 2650 4141 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-35b" d="M 550 -518 
+L 659 19 
+L 512 19 
+L 512 627 
+L 934 627 
+L 934 19 
+L 774 -518 
+L 550 -518 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-42"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(71.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(131.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(185.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(212.796875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(261.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(286.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(334.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(393.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(426.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(452.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(506.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(539.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(565.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(592.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-19e" transform="translate(646.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(706.296875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-101" transform="translate(764.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-12e" transform="translate(819.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(877.796875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-126" transform="translate(903.296875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(934.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(994.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(1027 0)"/>
+     <use xlink:href="#RalewayLF-Regular-312" transform="translate(1052.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-310" transform="translate(1110.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-312" transform="translate(1179 0)"/>
+     <use xlink:href="#RalewayLF-Regular-317" transform="translate(1237.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-35b" transform="translate(1281.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(1304.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(1329.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(1388.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(1446.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(1480.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(1505.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(1539.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(1598.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-19e" transform="translate(1646.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(1705.796875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(1733 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(1766.5 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- Source: Daily Beirut, Dec 22. -->
+    <g style="fill: #6e767c" transform="translate(43.2 467.28) scale(0.2016 -0.2016)">
+     <defs>
+      <path id="RalewayLF-Regular-a2" d="M 3226 3693 
+Q 3130 3802 3002 3888 
+Q 2874 3974 2714 4038 
+Q 2554 4102 2371 4140 
+Q 2189 4179 1984 4179 
+Q 1389 4179 1110 3952 
+Q 832 3725 832 3334 
+Q 832 3066 963 2912 
+Q 1094 2758 1376 2662 
+Q 1658 2566 2093 2464 
+Q 2579 2362 2931 2221 
+Q 3283 2080 3475 1840 
+Q 3667 1600 3667 1190 
+Q 3667 877 3545 646 
+Q 3424 416 3206 262 
+Q 2989 109 2688 35 
+Q 2387 -38 2029 -38 
+Q 1677 -38 1353 35 
+Q 1030 109 742 253 
+Q 454 397 205 621 
+L 429 986 
+Q 550 858 720 746 
+Q 890 634 1098 544 
+Q 1306 454 1546 406 
+Q 1786 358 2042 358 
+Q 2586 358 2890 556 
+Q 3194 755 3194 1146 
+Q 3194 1427 3040 1596 
+Q 2886 1766 2579 1875 
+Q 2272 1984 1824 2086 
+Q 1350 2195 1024 2329 
+Q 698 2464 534 2685 
+Q 371 2906 371 3270 
+Q 371 3693 579 3984 
+Q 787 4275 1152 4425 
+Q 1517 4576 1990 4576 
+Q 2291 4576 2550 4515 
+Q 2810 4454 3030 4339 
+Q 3251 4224 3443 4051 
+L 3226 3693 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-35a" d="M 416 2688 
+L 416 3315 
+L 787 3315 
+L 787 2688 
+L 416 2688 
+z
+M 416 0 
+L 416 627 
+L 787 627 
+L 787 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-24" d="M 570 0 
+L 570 4544 
+L 2112 4544 
+Q 2835 4544 3318 4240 
+Q 3802 3936 4045 3421 
+Q 4288 2906 4288 2278 
+Q 4288 1587 4022 1075 
+Q 3757 563 3267 281 
+Q 2778 0 2112 0 
+L 570 0 
+z
+M 3840 2278 
+Q 3840 2822 3638 3244 
+Q 3437 3667 3053 3907 
+Q 2669 4147 2112 4147 
+L 1018 4147 
+L 1018 397 
+L 2112 397 
+Q 2675 397 3059 646 
+Q 3443 896 3641 1321 
+Q 3840 1747 3840 2278 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-133" d="M 480 0 
+L 480 3334 
+L 915 3334 
+L 915 0 
+L 480 0 
+z
+M 480 4032 
+L 480 4672 
+L 915 4672 
+L 915 4032 
+L 480 4032 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-1bc" d="M 672 -1024 
+Q 762 -1030 845 -1033 
+Q 928 -1037 966 -1024 
+Q 1043 -1011 1113 -934 
+Q 1184 -858 1280 -640 
+Q 1376 -422 1549 0 
+L 96 3334 
+L 557 3334 
+L 1779 448 
+L 2906 3334 
+L 3341 3334 
+L 1613 -966 
+Q 1568 -1088 1478 -1193 
+Q 1389 -1299 1257 -1360 
+Q 1126 -1421 934 -1427 
+Q 877 -1434 816 -1430 
+Q 755 -1427 672 -1414 
+L 672 -1024 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-1c" d="M 3987 1171 
+Q 3987 832 3814 566 
+Q 3642 301 3350 150 
+Q 3059 0 2714 0 
+L 570 0 
+L 570 4544 
+L 2758 4544 
+Q 3078 4544 3312 4374 
+Q 3546 4205 3670 3939 
+Q 3795 3674 3795 3386 
+Q 3795 3046 3622 2758 
+Q 3450 2470 3142 2330 
+Q 3533 2214 3760 1900 
+Q 3987 1587 3987 1171 
+z
+M 3539 1248 
+Q 3539 1478 3436 1673 
+Q 3334 1869 3158 1990 
+Q 2982 2112 2758 2112 
+L 1018 2112 
+L 1018 390 
+L 2714 390 
+Q 2944 390 3129 512 
+Q 3315 634 3427 829 
+Q 3539 1024 3539 1248 
+z
+M 1018 4154 
+L 1018 2477 
+L 2579 2477 
+Q 2803 2477 2976 2595 
+Q 3149 2714 3251 2906 
+Q 3354 3098 3354 3315 
+Q 3354 3546 3258 3734 
+Q 3162 3923 2995 4038 
+Q 2829 4154 2618 4154 
+L 1018 4154 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-360" d="M 416 0 
+L 416 627 
+L 794 627 
+L 794 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-a2"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(60.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-19e" transform="translate(120.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(179.609375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-101" transform="translate(213.109375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(267.515625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-35a" transform="translate(326.21875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(345.015625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-24" transform="translate(370.515625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(441.609375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(496.109375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(517.90625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1bc" transform="translate(543.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(594.90625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1c" transform="translate(620.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(687 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(745.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(767.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-19e" transform="translate(802.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(862 0)"/>
+     <use xlink:href="#RalewayLF-Regular-35b" transform="translate(895.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(918 0)"/>
+     <use xlink:href="#RalewayLF-Regular-24" transform="translate(943.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(1015 0)"/>
+     <use xlink:href="#RalewayLF-Regular-101" transform="translate(1073.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(1128.609375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-312" transform="translate(1154.109375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-312" transform="translate(1212.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-360" transform="translate(1270.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- The AI Brief - LB Edition -->
+    <g style="fill: #6e767c" transform="translate(600.8985 467.28) scale(0.2016 -0.2016)">
+     <defs>
+      <path id="RalewayLF-Regular-af" d="M 3795 4147 
+L 2176 4147 
+L 2176 0 
+L 1728 0 
+L 1728 4147 
+L 109 4147 
+L 109 4544 
+L 3795 4544 
+L 3795 4147 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-1" d="M 1978 4544 
+L 2355 4544 
+L 4243 0 
+L 3770 0 
+L 3181 1421 
+L 1139 1421 
+L 557 0 
+L 77 0 
+L 1978 4544 
+z
+M 3078 1773 
+L 2163 4019 
+L 1235 1773 
+L 3078 1773 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-4e" d="M 570 0 
+L 570 4544 
+L 1018 4544 
+L 1018 0 
+L 570 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-373" d="M 416 1542 
+L 416 1946 
+L 2285 1946 
+L 2285 1542 
+L 416 1542 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-61" d="M 570 0 
+L 570 4544 
+L 1018 4544 
+L 1018 397 
+L 3642 397 
+L 3642 0 
+L 570 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-2a" d="M 3622 397 
+L 3622 0 
+L 570 0 
+L 570 4544 
+L 3565 4544 
+L 3565 4147 
+L 1018 4147 
+L 1018 2509 
+L 3238 2509 
+L 3238 2131 
+L 1018 2131 
+L 1018 397 
+L 3622 397 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-108" d="M 256 1658 
+Q 256 2131 451 2524 
+Q 646 2918 992 3155 
+Q 1338 3392 1779 3392 
+Q 2195 3392 2524 3171 
+Q 2854 2950 3040 2637 
+L 3040 4672 
+L 3475 4672 
+L 3475 525 
+Q 3475 435 3513 393 
+Q 3552 352 3629 346 
+L 3629 0 
+Q 3501 -19 3430 -13 
+Q 3296 -6 3193 96 
+Q 3091 198 3091 320 
+L 3091 646 
+Q 2893 320 2553 128 
+Q 2214 -64 1850 -64 
+Q 1504 -64 1213 77 
+Q 922 218 707 461 
+Q 493 704 374 1014 
+Q 256 1325 256 1658 
+z
+M 3040 1146 
+L 3040 2176 
+Q 2957 2406 2771 2595 
+Q 2586 2784 2352 2896 
+Q 2118 3008 1888 3008 
+Q 1619 3008 1401 2896 
+Q 1184 2784 1027 2592 
+Q 870 2400 787 2157 
+Q 704 1914 704 1658 
+Q 704 1389 797 1145 
+Q 890 902 1062 713 
+Q 1235 525 1459 422 
+Q 1683 320 1946 320 
+Q 2112 320 2291 384 
+Q 2470 448 2633 560 
+Q 2797 672 2905 825 
+Q 3014 979 3040 1146 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-af"/>
+     <use xlink:href="#RalewayLF-Regular-12e" transform="translate(61 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(119.296875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(178 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1" transform="translate(200.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-4e" transform="translate(268 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(292.796875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1c" transform="translate(318.296875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(384.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(419.984375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(441.78125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-126" transform="translate(499.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(530.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-373" transform="translate(556.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(598.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-61" transform="translate(623.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1c" transform="translate(682.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(748.78125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-2a" transform="translate(774.28125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-108" transform="translate(833.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(895.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(917.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(951.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(972.984375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(1032.484375 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- AI -->
+    <g style="fill: #ffffff" transform="translate(573.3747 465.552) scale(0.096768 -0.096768)">
+     <use xlink:href="#RalewayLF-Bold-1"/>
+     <use xlink:href="#RalewayLF-Bold-4e" transform="translate(67.203125 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- Response time -->
+    <g style="fill: #6e767c" transform="translate(84.030188 198.4248) scale(0.216 -0.216)">
+     <defs>
+      <path id="RalewayLF-Regular-9a" d="M 570 0 
+L 570 4544 
+L 2490 4544 
+Q 2784 4544 3027 4422 
+Q 3270 4301 3452 4093 
+Q 3635 3885 3734 3632 
+Q 3834 3379 3834 3117 
+Q 3834 2790 3709 2502 
+Q 3584 2214 3357 2016 
+Q 3130 1818 2822 1754 
+L 3936 0 
+L 3430 0 
+L 2362 1677 
+L 1018 1677 
+L 1018 0 
+L 570 0 
+z
+M 1018 2074 
+L 2502 2074 
+Q 2771 2074 2969 2221 
+Q 3168 2368 3277 2608 
+Q 3386 2848 3386 3117 
+Q 3386 3392 3261 3625 
+Q 3136 3859 2928 4003 
+Q 2720 4147 2464 4147 
+L 1018 4147 
+L 1018 2074 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-17f" d="M 2182 -64 
+Q 1766 -64 1436 153 
+Q 1107 371 915 691 
+L 915 -1363 
+L 480 -1363 
+L 480 3334 
+L 870 3334 
+L 870 2688 
+Q 1069 3002 1401 3197 
+Q 1734 3392 2112 3392 
+Q 2458 3392 2746 3248 
+Q 3034 3104 3245 2861 
+Q 3456 2618 3574 2307 
+Q 3693 1997 3693 1664 
+Q 3693 1197 3504 803 
+Q 3315 410 2976 173 
+Q 2637 -64 2182 -64 
+z
+M 2061 320 
+Q 2336 320 2553 432 
+Q 2771 544 2928 736 
+Q 3085 928 3168 1168 
+Q 3251 1408 3251 1664 
+Q 3251 1933 3158 2176 
+Q 3066 2419 2893 2604 
+Q 2720 2790 2496 2899 
+Q 2272 3008 2010 3008 
+Q 1843 3008 1664 2944 
+Q 1485 2880 1321 2761 
+Q 1158 2643 1049 2496 
+Q 941 2349 915 2182 
+L 915 1158 
+Q 1018 922 1190 733 
+Q 1363 544 1590 432 
+Q 1818 320 2061 320 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Regular-151" d="M 5440 0 
+L 5005 0 
+L 5005 1862 
+Q 5005 2445 4819 2720 
+Q 4634 2995 4269 2995 
+Q 3891 2995 3593 2726 
+Q 3296 2458 3174 2035 
+L 3174 0 
+L 2739 0 
+L 2739 1862 
+Q 2739 2451 2560 2723 
+Q 2381 2995 2010 2995 
+Q 1638 2995 1337 2732 
+Q 1037 2470 915 2042 
+L 915 0 
+L 480 0 
+L 480 3334 
+L 877 3334 
+L 877 2579 
+Q 1088 2970 1417 3181 
+Q 1747 3392 2150 3392 
+Q 2566 3392 2822 3155 
+Q 3078 2918 3136 2534 
+Q 3366 2957 3689 3174 
+Q 4013 3392 4422 3392 
+Q 4704 3392 4899 3289 
+Q 5094 3187 5212 2998 
+Q 5331 2810 5385 2544 
+Q 5440 2278 5440 1952 
+L 5440 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-9a"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(63.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(122.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-17f" transform="translate(170.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-15c" transform="translate(232.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(291.90625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(350.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(398.5 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(457.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(482.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(516.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-151" transform="translate(538 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(629.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- Irrelevant alarms -->
+    <g style="fill: #6e767c" transform="translate(348.689813 198.4248) scale(0.216 -0.216)">
+     <defs>
+      <path id="RalewayLF-Regular-1b5" d="M 1472 0 
+L 122 3334 
+L 576 3334 
+L 1715 435 
+L 2861 3334 
+L 3290 3334 
+L 1939 0 
+L 1472 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-4e"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(24.796875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(59.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(93.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(152.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(179.296875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1b5" transform="translate(236.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(288.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(343.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(400.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(434.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(459.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(514.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(541.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(596.09375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-151" transform="translate(631.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(723.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- Critical events -->
+    <g style="fill: #6e767c" transform="translate(635.725688 198.4248) scale(0.216 -0.216)">
+     <defs>
+      <path id="RalewayLF-Regular-1d" d="M 269 2304 
+Q 269 2720 413 3120 
+Q 557 3520 832 3849 
+Q 1107 4179 1510 4374 
+Q 1914 4570 2426 4570 
+Q 3034 4570 3466 4291 
+Q 3898 4013 4102 3578 
+L 3750 3360 
+Q 3603 3661 3379 3837 
+Q 3155 4013 2902 4089 
+Q 2650 4166 2400 4166 
+Q 1990 4166 1676 4003 
+Q 1363 3840 1148 3568 
+Q 934 3296 825 2960 
+Q 717 2624 717 2278 
+Q 717 1901 845 1555 
+Q 973 1210 1203 944 
+Q 1434 678 1744 521 
+Q 2054 365 2419 365 
+Q 2675 365 2944 454 
+Q 3213 544 3446 729 
+Q 3680 915 3821 1210 
+L 4192 1018 
+Q 4051 678 3756 441 
+Q 3462 205 3100 83 
+Q 2739 -38 2394 -38 
+Q 1926 -38 1536 163 
+Q 1146 365 861 701 
+Q 576 1037 422 1456 
+Q 269 1875 269 2304 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-1d"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(68.59375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(103.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(125.484375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(158.984375 0)"/>
+     <use xlink:href="#RalewayLF-Regular-101" transform="translate(180.78125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-e5" transform="translate(235.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-149" transform="translate(290.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-385" transform="translate(314.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(339.890625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1b5" transform="translate(397.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(448.6875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(507.390625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(565.1875 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(598.6875 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- 30 -->
+    <g style="fill: #a7adb1" transform="translate(71.172 291.6) scale(0.4608 -0.4608)">
+     <defs>
+      <path id="RalewayLF-Bold-313" d="M 1741 -45 
+Q 1376 -45 1078 48 
+Q 781 141 560 317 
+Q 339 493 211 736 
+L 672 1318 
+Q 736 1178 877 1043 
+Q 1018 909 1229 825 
+Q 1440 742 1709 742 
+Q 1971 742 2163 819 
+Q 2355 896 2460 1033 
+Q 2566 1171 2566 1370 
+Q 2566 1581 2435 1728 
+Q 2304 1875 2048 1952 
+Q 1792 2029 1421 2029 
+L 1210 2029 
+L 1210 2669 
+L 1434 2669 
+Q 1894 2669 2172 2829 
+Q 2451 2989 2451 3283 
+Q 2451 3462 2355 3593 
+Q 2259 3725 2099 3792 
+Q 1939 3859 1747 3859 
+Q 1427 3859 1180 3708 
+Q 934 3558 806 3322 
+L 250 3942 
+Q 390 4147 633 4291 
+Q 877 4435 1181 4518 
+Q 1485 4602 1811 4602 
+Q 2266 4602 2618 4445 
+Q 2970 4288 3168 4019 
+Q 3366 3750 3366 3405 
+Q 3366 3149 3260 2937 
+Q 3155 2726 2963 2585 
+Q 2771 2445 2509 2381 
+Q 2790 2336 3004 2173 
+Q 3219 2010 3337 1763 
+Q 3456 1517 3456 1229 
+Q 3456 826 3229 544 
+Q 3002 262 2614 108 
+Q 2227 -45 1741 -45 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-310" d="M 2240 -64 
+Q 1760 -58 1389 153 
+Q 1018 365 768 710 
+Q 518 1056 393 1456 
+Q 269 1856 269 2240 
+Q 269 2650 403 3059 
+Q 538 3469 797 3805 
+Q 1056 4141 1421 4342 
+Q 1786 4544 2240 4544 
+Q 2733 4544 3101 4326 
+Q 3469 4109 3718 3763 
+Q 3968 3418 4093 3014 
+Q 4218 2611 4218 2240 
+Q 4218 1824 4083 1417 
+Q 3949 1011 3689 678 
+Q 3430 346 3065 144 
+Q 2701 -58 2240 -64 
+z
+M 1158 2240 
+Q 1165 1971 1232 1705 
+Q 1299 1440 1430 1216 
+Q 1562 992 1766 854 
+Q 1971 717 2240 717 
+Q 2528 717 2733 864 
+Q 2938 1011 3069 1241 
+Q 3200 1472 3264 1734 
+Q 3328 1997 3328 2240 
+Q 3328 2509 3261 2774 
+Q 3194 3040 3056 3264 
+Q 2918 3488 2716 3625 
+Q 2515 3763 2240 3763 
+Q 1958 3763 1753 3616 
+Q 1549 3469 1417 3238 
+Q 1286 3008 1222 2745 
+Q 1158 2483 1158 2240 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Bold-313"/>
+     <use xlink:href="#RalewayLF-Bold-310" transform="translate(58.5 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- 5 -->
+    <g style="fill: #00664f" transform="translate(201.2499 291.6) scale(0.5184 -0.5184)">
+     <defs>
+      <path id="RalewayLF-Bold-315" d="M 1722 -64 
+Q 1229 -64 835 150 
+Q 442 365 230 730 
+L 723 1242 
+Q 909 992 1174 845 
+Q 1440 698 1728 698 
+Q 1958 698 2137 794 
+Q 2317 890 2416 1062 
+Q 2515 1235 2515 1459 
+Q 2515 1677 2419 1846 
+Q 2323 2016 2156 2109 
+Q 1990 2202 1779 2202 
+Q 1574 2202 1388 2109 
+Q 1203 2016 1094 1843 
+L 346 1843 
+L 870 4544 
+L 3110 4544 
+L 3110 3763 
+L 1491 3763 
+L 1312 2746 
+Q 1389 2829 1536 2883 
+Q 1683 2938 1901 2938 
+Q 2330 2938 2669 2749 
+Q 3008 2560 3203 2233 
+Q 3398 1907 3398 1478 
+Q 3398 1024 3177 675 
+Q 2957 326 2582 131 
+Q 2208 -64 1722 -64 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Bold-315"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- minutes -->
+    <g style="fill: #333f48" transform="translate(118.332 349.2) scale(0.216 -0.216)">
+     <use xlink:href="#RalewayLF-Regular-151"/>
+     <use xlink:href="#RalewayLF-Regular-133" transform="translate(91.90625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-153" transform="translate(113.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-19e" transform="translate(172 0)"/>
+     <use xlink:href="#RalewayLF-Regular-196" transform="translate(231.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(264 0)"/>
+     <use xlink:href="#RalewayLF-Regular-18a" transform="translate(322.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- &gt;99% -->
+    <g style="fill: #00664f" transform="translate(366.8112 291.6) scale(0.5184 -0.5184)">
+     <defs>
+      <path id="RalewayLF-Bold-3ac" d="M 3091 1427 
+L 390 -173 
+L 390 787 
+L 1843 1658 
+L 390 2566 
+L 390 3475 
+L 3091 1843 
+L 3091 1427 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-319" d="M 256 2995 
+Q 256 2573 464 2230 
+Q 672 1888 1033 1686 
+Q 1395 1485 1843 1485 
+Q 2061 1485 2243 1542 
+Q 2426 1600 2566 1715 
+Q 2707 1830 2797 1984 
+Q 2790 1574 2672 1283 
+Q 2554 992 2342 838 
+Q 2131 685 1843 685 
+Q 1562 685 1318 822 
+Q 1075 960 922 1197 
+L 429 659 
+Q 678 314 1043 125 
+Q 1408 -64 1830 -64 
+Q 2368 -64 2765 230 
+Q 3162 525 3376 1097 
+Q 3590 1670 3590 2496 
+Q 3590 3155 3385 3619 
+Q 3181 4083 2806 4329 
+Q 2432 4576 1920 4576 
+Q 1453 4576 1075 4368 
+Q 698 4160 477 3801 
+Q 256 3443 256 2995 
+z
+M 1914 3859 
+Q 2144 3859 2333 3737 
+Q 2522 3616 2640 3424 
+Q 2758 3232 2758 2995 
+Q 2758 2771 2643 2582 
+Q 2528 2394 2339 2282 
+Q 2150 2170 1920 2170 
+Q 1690 2170 1498 2282 
+Q 1306 2394 1194 2582 
+Q 1082 2771 1082 3002 
+Q 1082 3232 1197 3427 
+Q 1312 3622 1501 3740 
+Q 1690 3859 1914 3859 
+z
+" transform="scale(0.015625)"/>
+      <path id="RalewayLF-Bold-3be" d="M 1280 2669 
+Q 986 2669 749 2800 
+Q 512 2931 368 3152 
+Q 224 3373 224 3642 
+Q 224 3910 368 4131 
+Q 512 4352 749 4480 
+Q 986 4608 1280 4608 
+Q 1574 4608 1814 4480 
+Q 2054 4352 2195 4131 
+Q 2336 3910 2336 3642 
+Q 2336 3373 2195 3152 
+Q 2054 2931 1814 2800 
+Q 1574 2669 1280 2669 
+z
+M 1280 3098 
+Q 1408 3098 1510 3174 
+Q 1613 3251 1673 3372 
+Q 1734 3494 1734 3635 
+Q 1734 3789 1670 3910 
+Q 1606 4032 1504 4105 
+Q 1402 4179 1280 4179 
+Q 1152 4179 1049 4105 
+Q 947 4032 886 3910 
+Q 826 3789 826 3642 
+Q 826 3494 890 3369 
+Q 954 3245 1056 3171 
+Q 1158 3098 1280 3098 
+z
+M 3750 -64 
+Q 3456 -64 3219 64 
+Q 2982 192 2838 413 
+Q 2694 634 2694 902 
+Q 2694 1178 2838 1395 
+Q 2982 1613 3219 1744 
+Q 3456 1875 3750 1875 
+Q 4045 1875 4285 1744 
+Q 4525 1613 4665 1395 
+Q 4806 1178 4806 909 
+Q 4806 640 4665 419 
+Q 4525 198 4285 67 
+Q 4045 -64 3750 -64 
+z
+M 3750 365 
+Q 3878 365 3980 441 
+Q 4083 518 4144 640 
+Q 4205 762 4205 902 
+Q 4205 1056 4144 1177 
+Q 4083 1299 3977 1372 
+Q 3872 1446 3750 1446 
+Q 3629 1446 3523 1372 
+Q 3418 1299 3357 1174 
+Q 3296 1050 3296 909 
+Q 3296 755 3360 633 
+Q 3424 512 3526 438 
+Q 3629 365 3750 365 
+z
+M 589 301 
+L 2387 2406 
+L 4051 4595 
+L 4442 4250 
+L 2688 2176 
+L 973 -45 
+L 589 301 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Bold-3ac"/>
+     <use xlink:href="#RalewayLF-Bold-319" transform="translate(51.5 0)"/>
+     <use xlink:href="#RalewayLF-Bold-319" transform="translate(112.203125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-3be" transform="translate(172.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- fewer -->
+    <g style="fill: #333f48" transform="translate(403.704 349.2) scale(0.216 -0.216)">
+     <defs>
+      <path id="RalewayLF-Regular-1b6" d="M 4678 3334 
+L 5107 3334 
+L 3674 0 
+L 3296 0 
+L 2598 1658 
+L 1907 0 
+L 1530 0 
+L 96 3334 
+L 518 3334 
+L 1734 448 
+L 2349 1952 
+L 1786 3328 
+L 2176 3328 
+L 2598 2246 
+L 3027 3328 
+L 3411 3328 
+L 2854 1952 
+L 3469 448 
+L 4678 3334 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#RalewayLF-Regular-126"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(31.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1b6" transform="translate(88.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(168.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(226.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- 90% -->
+    <g style="fill: #00664f" transform="translate(651.32595 291.6) scale(0.5184 -0.5184)">
+     <use xlink:href="#RalewayLF-Bold-319"/>
+     <use xlink:href="#RalewayLF-Bold-310" transform="translate(60.703125 0)"/>
+     <use xlink:href="#RalewayLF-Bold-3be" transform="translate(130.796875 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- fewer -->
+    <g style="fill: #333f48" transform="translate(677.304 349.2) scale(0.216 -0.216)">
+     <use xlink:href="#RalewayLF-Regular-126"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(31.40625 0)"/>
+     <use xlink:href="#RalewayLF-Regular-1b6" transform="translate(88.703125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-10e" transform="translate(168.203125 0)"/>
+     <use xlink:href="#RalewayLF-Regular-182" transform="translate(226.90625 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p569c2c1cbd">
+   <rect x="0" y="0" width="864" height="486"/>
+  </clipPath>
+ </defs>
+</svg>
