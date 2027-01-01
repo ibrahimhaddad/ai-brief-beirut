@@ -1,9 +1,4 @@
 # Open opportunities. Deadlines are quoted strings (YYYY-MM-DD); past deadlines drop off the home page automatically at the next build.
-- name: "Diwan Lab, Lebanon's public-sector innovation lab (Siren Analytics, with the Ministry of State for Technology and AI)"
-  deadline: "2026-12-31"
-  who: "Anyone ready to build solutions for public challenges, including fresh graduates, entrepreneurs, technology experts and public-sector specialists; an eight-week hybrid programme, no prize named."
-  audiences: [students, entrepreneurs]
-  source_url: "https://diwanlab.com/"
 - name: "KAUST graduate admissions for fall 2027, round 2"
   deadline: "2027-01-03"
   who: "MS, MS/PhD and PhD applicants; admitted students get the KAUST Fellowship (tuition, housing, insurance and a stipend)."
@@ -24,11 +19,26 @@
   who: "Researchers, teachers and education professionals worldwide; chapters in English for a Springer volume."
   audiences: [faculty]
   source_url: "https://appels-propositions.auf.org/en/transformation-pedagogique-axee-sur-les-scenarios-meilleures-pratiques-en-matiere-d-intelligence-artificielle-dans-l-education"
+- name: "BlueDot Impact Deep Field fellowship in AI safety, round 1"
+  deadline: "2027-01-24"
+  who: "Anyone 18 or over, from anywhere, planning full-time AI safety work afterwards; eight weeks in San Francisco with flights, housing, food and a $10,000 stipend; later rounds close Feb 28 and Apr 4."
+  audiences: [students]
+  source_url: "https://bluedot.org/programs/deep-field"
+- name: "Call for papers, ICAIEP 2027 on AI in professional practice (Education University of Hong Kong)"
+  deadline: "2027-01-29"
+  who: "Authors in nine tracks, including AI in education; papers in English or Chinese; conference on Apr 3, 2027."
+  audiences: [faculty]
+  source_url: "https://www.eduhk.hk/icaiep2027/call-for-papers.html"
 - name: "World Economic Forum Technology Pioneers 2027"
   deadline: "2027-01-31"
   who: "Series A frontier-tech companies under 10 years old, from any region."
   audiences: [entrepreneurs, enterprises]
   source_url: "https://initiatives.weforum.org/technology-pioneers/criteria"
+- name: "Hub71+ AI, Cohort 21, Abu Dhabi"
+  deadline: "2027-02-28"
+  who: "AI startups from pre-seed to Series A; at least one founder relocates to Abu Dhabi; AED 250,000 in-kind plus AED 250,000 cash for equity. Hub71 gives the deadline only as February 2027."
+  audiences: [entrepreneurs]
+  source_url: "https://www.hub71.com/program/hub71-plus-ai"
 - name: "Microsoft Imagine Cup 2027"
   deadline: "2027-02-28"
   who: "Startups registered on or after Nov 2, 2024, not past Series C; founders 18 or over; students not required."
