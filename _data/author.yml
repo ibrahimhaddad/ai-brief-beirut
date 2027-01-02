@@ -1,5 +1,5 @@
 # Author profile. Edit this one file to update the bio everywhere on the site.
-# Planned update: 1 January 2027.
+# Last updated: 2 January 2027.
 name: "Dr. Ibrahim F. Haddad"
 credentials: "Ph.D."
 headshot: "/assets/img/2026-10-29-ibrahim-haddad.jpg"
@@ -9,10 +9,10 @@ credibility: "more than 25 years leading engineering organizations, open source 
 # One sentence shown at the end of every issue.
 byline: "Written by Dr. Ibrahim F. Haddad, who previously served as founding executive director of the PyTorch Foundation and executive director of LF AI & Data Foundation."
 bio:
-  - "Dr. Ibrahim F. Haddad writes The AI Brief - LB Edition. He has spent more than 25 years leading engineering organizations and open source ecosystems. He currently leads the In-Car eXperience Engineering organization at Volvo Cars, overseeing the software teams delivering the next-generation Android-based in-vehicle infotainment platform across multiple vehicle programs."
-  - "He previously served as VP of Strategic Programs (AI) at the Linux Foundation, executive director of LF AI & Data Foundation, and founding executive director of the PyTorch Foundation. During his time at LF AI & Data, membership grew from 9 companies to 77 and the project portfolio from 3 to 70. He co-created the Model Openness Framework, which assesses how open an AI model is, and founded the Generative AI Commons, which brought more than 80 organizations under one neutral governance model."
-  - "Before the Linux Foundation he built Samsung's global open source engineering group from nothing to more than 100 engineers on three continents."
-  - "He has advised the World Bank Group and presented on AI regulation to the European and UK Parliaments. He has written or co-written 7 books and more than 150 technical reports, holds a Ph.D. with honors in Computer Science from Concordia University, and works in English, French and Arabic."
+  - "Dr. Ibrahim F. Haddad writes The AI Brief - LB Edition. He is Associate Vice President for Artificial Intelligence at the Lebanese American University and Senior Advisor to the World Bank Group on how governments adopt, govern and procure open source software and AI. The AI Brief is his independent publication, and the views in it are his own."
+  - "He has spent more than 25 years leading engineering organizations and open source ecosystems. Until November 2026 he led the In-Car eXperience organization at Volvo Cars, close to 400 people. He previously served as VP of Strategic Programs (AI) at the Linux Foundation, executive director of LF AI & Data Foundation, and founding executive director of the PyTorch Foundation. During his time at LF AI & Data, membership grew from 9 companies to 77 and the project portfolio from 3 to 70. He co-created the Model Openness Framework, which assesses how open an AI model is, and founded the Generative AI Commons, which brought more than 80 organizations under one neutral governance model."
+  - "Before the Linux Foundation he built Samsung's global open source engineering group from nothing to 110 engineers across seven countries in three years."
+  - "He has presented on AI regulation to the European and UK Parliaments. He has written or co-written 7 books, 23 e-books and more than 150 technical reports, holds a Ph.D. with honors in Computer Science from Concordia University, and works in English, French and Arabic."
 links:
   - label: "Full profile at IbrahimatLinux.com"
     url: "https://www.ibrahimatlinux.com/about/"
